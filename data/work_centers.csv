@@ -1,0 +1,8 @@
+work_center,description,cycle_time_min,passes_per_motorcycle,load_per_motorcycle_min
+M163-MO1,Tyre and rim assembly,0.9,2,1.8
+M163-MO2,Inflation and balancing,0.9,2,1.8
+A163-MO3,Frame assembly,1.8,1,1.8
+A163-MO4,Handlebar assembly,1.7,1,1.7
+M163-MO5,Clutch and dashboard assembly,1.8,1,1.8
+A163-M06,Functional test,1.5,1,1.5
+M163-M07,Final inspection and packaging,1.0,1,1.0

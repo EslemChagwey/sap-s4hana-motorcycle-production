@@ -1,0 +1,6 @@
+parent,item,component,description,quantity,unit
+G2-26-163-MOT-03,0010,G2-26-163-CAD-02,Frame,1,PC
+G2-26-163-MOT-03,0020,G2-26-163-EMB-02,Clutch,1,PC
+G2-26-163-MOT-03,0030,G2-26-163-TDB-01,Dashboard,1,PC
+G2-26-163-CAD-02,0010,G2-26-163-ROU-01,Wheel,2,PC
+G2-26-163-EMB-02,0010,G2-26-163-GUI-01,Handlebar,1,PC
